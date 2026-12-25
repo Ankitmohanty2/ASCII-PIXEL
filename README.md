@@ -18,6 +18,7 @@ Python scripts for rendering images and videos as ASCII art with OpenCV and Pyga
 
 Install the Python packages:
 
+
 ```bash
 pip install opencv-python numpy pygame pillow
 ```
